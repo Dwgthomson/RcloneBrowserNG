@@ -2555,7 +2555,7 @@ bool MainWindow::startDetachedTerminalCommand(const QStringList &args,
       }
     }
     if (terminal.isEmpty()) {
-      QMessageBox::critical(this, errorTitle,
+      QMessageBox::critical(this, "Error",
                             "Not sure how to launch terminal!\n"
                             "Please set path to terminal executable in "
                             "$TERMINAL environment variable.",
