@@ -134,7 +134,7 @@ jobs:
 
           linuxdeploy \
             --appdir AppDir \
-            --desktop-file=AppDir/usr/share/applications/rclone-browser.desktop \
+            --desktop-file=AppDir/usr/share/applications/io.github.sysadmindoc.rclonebrowserng.desktop \
             --plugin qt \
             --output appimage
 
