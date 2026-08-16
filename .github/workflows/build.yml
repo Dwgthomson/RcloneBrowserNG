@@ -1,4 +1,4 @@
-name: Build Rclone Browser
+name: Build Rclone Browser NG
 
 on:
 #  push:
